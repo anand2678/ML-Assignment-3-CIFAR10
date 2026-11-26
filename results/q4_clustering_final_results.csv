@@ -1,0 +1,2 @@
+Method,Number of Clusters,Validation Silhouette,Test ARI,Test NMI
+KMeans,5,0.013181882,0.05576752833856256,0.10162087265290762

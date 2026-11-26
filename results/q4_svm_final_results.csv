@@ -1,0 +1,2 @@
+Kernel,C,Validation Accuracy,Test Accuracy,Macro F1
+rbf,1,0.4686,0.4652,0.4632349156625041
