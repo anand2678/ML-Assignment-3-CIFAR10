@@ -1,0 +1,11 @@
+Epoch 1/10 | Train Acc: 0.3222 | Val Acc: 0.3726 | Train Loss: 1.8700 | Val Loss: 1.7391
+Epoch 2/10 | Train Acc: 0.4001 | Val Acc: 0.4140 | Train Loss: 1.6758 | Val Loss: 1.6342
+Epoch 3/10 | Train Acc: 0.4305 | Val Acc: 0.4434 | Train Loss: 1.5954 | Val Loss: 1.5551
+Epoch 4/10 | Train Acc: 0.4514 | Val Acc: 0.4600 | Train Loss: 1.5287 | Val Loss: 1.5378
+Epoch 5/10 | Train Acc: 0.4668 | Val Acc: 0.4714 | Train Loss: 1.4882 | Val Loss: 1.4950
+Epoch 6/10 | Train Acc: 0.4810 | Val Acc: 0.4790 | Train Loss: 1.4558 | Val Loss: 1.4671
+Epoch 7/10 | Train Acc: 0.4919 | Val Acc: 0.4862 | Train Loss: 1.4218 | Val Loss: 1.4503
+Epoch 8/10 | Train Acc: 0.5031 | Val Acc: 0.4858 | Train Loss: 1.3955 | Val Loss: 1.4522
+Epoch 9/10 | Train Acc: 0.5122 | Val Acc: 0.4946 | Train Loss: 1.3684 | Val Loss: 1.4224
+Epoch 10/10 | Train Acc: 0.5201 | Val Acc: 0.4990 | Train Loss: 1.3399 | Val Loss: 1.4565
+Original MLP training completed!

@@ -1,0 +1,4 @@
+Original MLP parameters: 1707274
+CNN parameters: 1685066
+Parameter difference (%): 1.3007871027146198
+CNN output shape: torch.Size([1, 10])

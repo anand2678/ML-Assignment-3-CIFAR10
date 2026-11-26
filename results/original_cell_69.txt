@@ -1,0 +1,10 @@
+Selected representation: Denoising-AE
+X_train : (45000, 512)
+y_train : (45000,)
+X_val : (5000, 512)
+y_val : (5000,)
+X_test : (10000, 512)
+y_test : (10000,)
+
+Features saved for Q4!
+Q3 completed successfully!

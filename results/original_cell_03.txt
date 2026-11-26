@@ -1,0 +1,5 @@
+100%|██████████| 170M/170M [21:27<00:00, 132kB/s]
+
+Training images: 50000
+Test images: 10000
+Number of classes: 10

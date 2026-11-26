@@ -1,0 +1,5 @@
+Clean MLP
+Test Accuracy: 49.32%
+Mean Confidence: 51.49%
+Correct Prediction Confidence: 59.99%
+Incorrect Prediction Confidence: 43.21%

@@ -1,0 +1,4 @@
+MLP variable: mlp_original
+MLP variable: mlp_permuted
+MLP variable: shuffled_mlp
+MLP variable: translated_mlp

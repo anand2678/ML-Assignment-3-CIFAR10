@@ -1,0 +1,2 @@
+Memorization results saved successfully!
+['q1_memorization_history.csv', 'q1_memorization_model.pth']

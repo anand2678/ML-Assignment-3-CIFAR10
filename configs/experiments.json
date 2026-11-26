@@ -1,0 +1,38 @@
+{
+  "split_seed": 26001,
+  "train": 45000,
+  "validation": 5000,
+  "test": 10000,
+  "batch_size": 128,
+  "q4_recovery": {
+    "latent_dim": 512,
+    "epochs": 15,
+    "noise_std": 0.2,
+    "learning_rate": 0.001,
+    "model_seed": 42,
+    "validation_noise_seed": 2026,
+    "svm_subset": 5000,
+    "svm_seed": 42,
+    "kernels": [
+      "linear",
+      "poly",
+      "rbf"
+    ],
+    "C": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "k": [
+      5,
+      10,
+      15,
+      20,
+      30
+    ],
+    "kmeans_n_init": 10,
+    "kmeans_max_iter": 300
+  }
+}

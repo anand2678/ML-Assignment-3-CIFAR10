@@ -1,0 +1,4 @@
+Original MLP parameters: 1707274
+Local MLP parameters: 1698506
+Parameter difference (%): 0.513567242282141
+Output shape: torch.Size([1, 10])

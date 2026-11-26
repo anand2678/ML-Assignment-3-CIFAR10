@@ -1,0 +1,10 @@
+   Bottleneck Size  Parameters  Compression Ratio  Best Epoch  \
+0               32      464227               96.0          13   
+1              128      857539               24.0          14   
+2              512     2430787                6.0          15   
+
+   Best Validation MSE  
+0             0.011824  
+1             0.004654  
+2             0.002946  
+Selected bottleneck: 512

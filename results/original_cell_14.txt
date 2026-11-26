@@ -1,0 +1,2 @@
+Original MLP Test Accuracy: 49.32 %
+Permuted MLP Test Accuracy: 48.46 %

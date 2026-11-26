@@ -1,0 +1,7 @@
+  Condition  Test Accuracy (%)  Reconstruction MSE
+0     Clean              74.91            0.000000
+1     Noisy              30.49            0.033298
+2  Denoised              55.54            0.005151
+Classification improvement: 25.05 percentage points
+Reconstruction MSE reduction: 84.53%
+Denoising evaluation saved!

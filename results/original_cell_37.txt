@@ -1,0 +1,11 @@
+q2_shuffled_cnn | Epoch 1/10 | Train Loss: 1.9762 | Train Acc: 0.2565 | Val Loss: 1.8290 | Val Acc: 0.3372
+q2_shuffled_cnn | Epoch 2/10 | Train Loss: 1.7434 | Train Acc: 0.3589 | Val Loss: 1.6269 | Val Acc: 0.4062
+q2_shuffled_cnn | Epoch 3/10 | Train Loss: 1.5656 | Train Acc: 0.4304 | Val Loss: 1.5200 | Val Acc: 0.4524
+q2_shuffled_cnn | Epoch 4/10 | Train Loss: 1.4582 | Train Acc: 0.4716 | Val Loss: 1.4601 | Val Acc: 0.4680
+q2_shuffled_cnn | Epoch 5/10 | Train Loss: 1.3806 | Train Acc: 0.4981 | Val Loss: 1.4413 | Val Acc: 0.4870
+q2_shuffled_cnn | Epoch 6/10 | Train Loss: 1.3119 | Train Acc: 0.5250 | Val Loss: 1.4111 | Val Acc: 0.4892
+q2_shuffled_cnn | Epoch 7/10 | Train Loss: 1.2451 | Train Acc: 0.5506 | Val Loss: 1.4597 | Val Acc: 0.4846
+q2_shuffled_cnn | Epoch 8/10 | Train Loss: 1.1796 | Train Acc: 0.5748 | Val Loss: 1.4246 | Val Acc: 0.4878
+q2_shuffled_cnn | Epoch 9/10 | Train Loss: 1.1157 | Train Acc: 0.5977 | Val Loss: 1.4351 | Val Acc: 0.5014
+q2_shuffled_cnn | Epoch 10/10 | Train Loss: 1.0482 | Train Acc: 0.6234 | Val Loss: 1.4402 | Val Acc: 0.4990
+Training time: 1.27 minutes

@@ -1,0 +1,14 @@
+AE-32 | Test MSE: 0.011562
+AE-128 | Test MSE: 0.004545
+AE-512 | Test MSE: 0.002884
+
+   Bottleneck Size  Parameters  Compression Ratio  Best Epoch  \
+0               32      464227               96.0          13   
+1              128      857539               24.0          14   
+2              512     2430787                6.0          15   
+
+   Best Validation MSE  Test MSE  
+0             0.011824  0.011562  
+1             0.004654  0.004545  
+2             0.002946  0.002884  
+Reconstruction results saved!

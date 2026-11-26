@@ -1,0 +1,13 @@
+Epoch 1/10 | Train Loss: 1.5764 | Train Acc: 0.4260 | Val Loss: 1.2887 | Val Acc: 0.5360
+Epoch 2/10 | Train Loss: 1.1336 | Train Acc: 0.5938 | Val Loss: 1.0318 | Val Acc: 0.6320
+Epoch 3/10 | Train Loss: 0.9231 | Train Acc: 0.6721 | Val Loss: 0.9331 | Val Acc: 0.6732
+Epoch 4/10 | Train Loss: 0.7865 | Train Acc: 0.7229 | Val Loss: 0.8423 | Val Acc: 0.7080
+Epoch 5/10 | Train Loss: 0.6660 | Train Acc: 0.7682 | Val Loss: 0.7506 | Val Acc: 0.7382
+Epoch 6/10 | Train Loss: 0.5792 | Train Acc: 0.7969 | Val Loss: 0.7067 | Val Acc: 0.7536
+Epoch 7/10 | Train Loss: 0.4853 | Train Acc: 0.8300 | Val Loss: 0.7532 | Val Acc: 0.7508
+Epoch 8/10 | Train Loss: 0.4065 | Train Acc: 0.8581 | Val Loss: 0.7521 | Val Acc: 0.7514
+Epoch 9/10 | Train Loss: 0.3259 | Train Acc: 0.8847 | Val Loss: 0.8576 | Val Acc: 0.7438
+Epoch 10/10 | Train Loss: 0.2544 | Train Acc: 0.9098 | Val Loss: 0.8433 | Val Acc: 0.7554
+
+Total training time: 1.24 minutes
+CNN training completed and results saved!

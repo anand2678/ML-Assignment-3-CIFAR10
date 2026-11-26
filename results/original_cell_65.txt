@@ -1,0 +1,18 @@
+
+Extracting features: AE-32
+Training features: (45000, 32)
+Validation features: (5000, 32)
+
+Extracting features: AE-128
+Training features: (45000, 128)
+Validation features: (5000, 128)
+
+Extracting features: AE-512
+Training features: (45000, 512)
+Validation features: (5000, 512)
+
+Extracting features: Denoising-AE
+Training features: (45000, 512)
+Validation features: (5000, 512)
+
+Feature extraction completed!

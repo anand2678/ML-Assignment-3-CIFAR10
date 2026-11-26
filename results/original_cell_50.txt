@@ -1,0 +1,20 @@
+
+Bottleneck size: 32
+Parameters: 464,227
+Latent shape: torch.Size([1, 32])
+Output shape: torch.Size([1, 3, 32, 32])
+
+Bottleneck size: 128
+Parameters: 857,539
+Latent shape: torch.Size([1, 128])
+Output shape: torch.Size([1, 3, 32, 32])
+
+Bottleneck size: 512
+Parameters: 2,430,787
+Latent shape: torch.Size([1, 512])
+Output shape: torch.Size([1, 3, 32, 32])
+
+   Bottleneck Size  Parameters  Compression Ratio
+0               32      464227               96.0
+1              128      857539               24.0
+2              512     2430787                6.0

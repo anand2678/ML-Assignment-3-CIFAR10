@@ -1,0 +1,19 @@
+q3_ae_128 | Epoch 1/15 | Train MSE: 0.005532 | Val MSE: 0.004846
+q3_ae_128 | Epoch 2/15 | Train MSE: 0.004608 | Val MSE: 0.004798
+q3_ae_128 | Epoch 3/15 | Train MSE: 0.004595 | Val MSE: 0.004784
+q3_ae_128 | Epoch 4/15 | Train MSE: 0.004583 | Val MSE: 0.004783
+q3_ae_128 | Epoch 5/15 | Train MSE: 0.004570 | Val MSE: 0.004767
+q3_ae_128 | Epoch 6/15 | Train MSE: 0.004563 | Val MSE: 0.004775
+q3_ae_128 | Epoch 7/15 | Train MSE: 0.004544 | Val MSE: 0.004792
+q3_ae_128 | Epoch 8/15 | Train MSE: 0.004533 | Val MSE: 0.004705
+q3_ae_128 | Epoch 9/15 | Train MSE: 0.004522 | Val MSE: 0.004713
+q3_ae_128 | Epoch 10/15 | Train MSE: 0.004504 | Val MSE: 0.004757
+q3_ae_128 | Epoch 11/15 | Train MSE: 0.004489 | Val MSE: 0.004712
+q3_ae_128 | Epoch 12/15 | Train MSE: 0.004487 | Val MSE: 0.004702
+q3_ae_128 | Epoch 13/15 | Train MSE: 0.004465 | Val MSE: 0.004668
+q3_ae_128 | Epoch 14/15 | Train MSE: 0.004449 | Val MSE: 0.004654
+q3_ae_128 | Epoch 15/15 | Train MSE: 0.004447 | Val MSE: 0.004689
+
+Best epoch: 14
+Best Validation MSE: 0.004654
+Training time: 1.89 minutes

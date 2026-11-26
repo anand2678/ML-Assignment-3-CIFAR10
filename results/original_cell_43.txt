@@ -1,0 +1,30 @@
+
+Clean CNN
+Test Accuracy: 74.91%
+Mean Confidence: 86.18%
+Correct Prediction Confidence: 91.34%
+Incorrect Prediction Confidence: 70.79%
+
+Shuffled MLP
+Test Accuracy: 49.44%
+Mean Confidence: 52.22%
+Correct Prediction Confidence: 60.56%
+Incorrect Prediction Confidence: 44.06%
+
+Shuffled CNN
+Test Accuracy: 50.94%
+Mean Confidence: 58.48%
+Correct Prediction Confidence: 66.65%
+Incorrect Prediction Confidence: 50.00%
+
+Translated MLP
+Test Accuracy: 43.64%
+Mean Confidence: 44.98%
+Correct Prediction Confidence: 52.22%
+Incorrect Prediction Confidence: 39.37%
+
+Translated CNN
+Test Accuracy: 73.14%
+Mean Confidence: 74.28%
+Correct Prediction Confidence: 81.07%
+Incorrect Prediction Confidence: 55.81%

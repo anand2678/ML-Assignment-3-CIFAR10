@@ -1,0 +1,6 @@
+data/
+models/
+__pycache__/
+results/q4_selected_features.npz
+*.pth
+.ipynb_checkpoints/

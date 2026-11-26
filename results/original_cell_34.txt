@@ -1,0 +1,2 @@
+<Figure size 1200x500 with 10 Axes>
+Pixel values preserved: True

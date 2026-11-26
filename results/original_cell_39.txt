@@ -1,0 +1,11 @@
+q2_translated_mlp | Epoch 1/10 | Train Loss: 1.9835 | Train Acc: 0.2697 | Val Loss: 1.8438 | Val Acc: 0.3378
+q2_translated_mlp | Epoch 2/10 | Train Loss: 1.8332 | Train Acc: 0.3324 | Val Loss: 1.7723 | Val Acc: 0.3558
+q2_translated_mlp | Epoch 3/10 | Train Loss: 1.7580 | Train Acc: 0.3653 | Val Loss: 1.7115 | Val Acc: 0.3796
+q2_translated_mlp | Epoch 4/10 | Train Loss: 1.7067 | Train Acc: 0.3867 | Val Loss: 1.6761 | Val Acc: 0.3980
+q2_translated_mlp | Epoch 5/10 | Train Loss: 1.6756 | Train Acc: 0.3944 | Val Loss: 1.6486 | Val Acc: 0.4070
+q2_translated_mlp | Epoch 6/10 | Train Loss: 1.6488 | Train Acc: 0.4048 | Val Loss: 1.6281 | Val Acc: 0.4226
+q2_translated_mlp | Epoch 7/10 | Train Loss: 1.6310 | Train Acc: 0.4130 | Val Loss: 1.6211 | Val Acc: 0.4160
+q2_translated_mlp | Epoch 8/10 | Train Loss: 1.6053 | Train Acc: 0.4224 | Val Loss: 1.6010 | Val Acc: 0.4274
+q2_translated_mlp | Epoch 9/10 | Train Loss: 1.5928 | Train Acc: 0.4265 | Val Loss: 1.6155 | Val Acc: 0.4192
+q2_translated_mlp | Epoch 10/10 | Train Loss: 1.5747 | Train Acc: 0.4330 | Val Loss: 1.5758 | Val Acc: 0.4408
+Training time: 1.19 minutes

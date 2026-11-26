@@ -1,0 +1,10 @@
+          Model  Parameters  Training Accuracy  Validation Accuracy  \
+0  Original MLP     1707274           0.520089               0.4990   
+1  Permuted MLP     1707274           0.524422               0.4800   
+2     Local MLP     1698506           0.787900               0.5836   
+
+   Test Accuracy  
+0         0.4932  
+1         0.4846  
+2         0.5783  
+Q1 final results saved successfully!

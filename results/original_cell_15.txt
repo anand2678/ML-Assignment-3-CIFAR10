@@ -1,0 +1,3 @@
+Total training images: 10000
+Clean labels: 8071
+Corrupted labels: 1929

@@ -1,0 +1,25 @@
+
+Clean CNN
+Dog -> Cat: 205 errors
+Cat -> Dog: 116 errors
+Ship -> Airplane: 97 errors
+
+Shuffled MLP
+Cat -> Dog: 342 errors
+Deer -> Frog: 218 errors
+Bird -> Frog: 174 errors
+
+Shuffled CNN
+Cat -> Dog: 368 errors
+Truck -> Automobile: 319 errors
+Cat -> Frog: 163 errors
+
+Translated MLP
+Truck -> Automobile: 236 errors
+Cat -> Frog: 233 errors
+Deer -> Frog: 214 errors
+
+Translated CNN
+Cat -> Dog: 207 errors
+Dog -> Cat: 172 errors
+Deer -> Bird: 157 errors

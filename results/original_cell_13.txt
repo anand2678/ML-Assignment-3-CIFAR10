@@ -1,0 +1,3 @@
+       Model  Parameters  Final Training Accuracy  Final Validation Accuracy
+Original MLP     1707274                 0.520089                      0.499
+Permuted MLP     1707274                 0.524422                      0.480

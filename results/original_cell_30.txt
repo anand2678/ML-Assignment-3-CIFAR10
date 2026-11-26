@@ -1,0 +1,2 @@
+Local MLP Test Accuracy: 57.83%
+Local MLP Test Loss: 1.3778
