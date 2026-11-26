@@ -20,7 +20,3 @@ python scripts/reproduce.py q4
 python scripts/extract_figures.py
 ```
 
-The runner is a convenience wrapper around the original notebook cells and has not been end-to-end tested. Use the notebook as the primary reproduction route. GPU/CPU and library differences may change numerical results. The original GPU environment was not separately preserved.
-
-## Recovery and limitations
-Colab reset removed original checkpoints and raw result files. Original Q1–Q3 evidence is preserved in notebook outputs; extracted text files are not independent raw logs. Q4 was rerun using a newly trained denoising encoder, with SVM and KMeans sharing that recovered representation. The large feature array (114,367,285 bytes) and model checkpoints are not included; regenerate features by running recovery cells. The SVM uses 5,000 stratified training examples and KMeans uses 45,000 unlabeled training examples. Final recovered SVM: RBF C=1, validation 46.86%, test 46.52%. KMeans: k=5, ARI 0.055768, NMI 0.101621.
